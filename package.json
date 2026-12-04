@@ -64,8 +64,8 @@
     "@upstash/ratelimit": "^2.2.4",
     "@upstash/realtime": "^1.2.2",
     "@upstash/redis": "^1.41.1",
-    "ioredis": "^6.1.0",
+    "ioredis": "^6.1.1",
     "undici": "^8.14.0"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.26.0"
 }
