@@ -1,3 +1,13 @@
+## [1.5.2] - 2026-12-08
+
+### Bug Fixes
+
+- *(update)* Update redis
+
+### Miscellaneous Tasks
+
+- *(ci)* Update ubuntu version for CI and release workflows
+
 ## [1.5.1] - 2026-11-28
 
 ### Bug Fixes

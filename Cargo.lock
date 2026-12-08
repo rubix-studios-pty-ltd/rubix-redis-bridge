@@ -880,7 +880,7 @@ dependencies = [
 
 [[package]]
 name = "rubix-redis-bridge"
-version = "1.5.1"
+version = "1.5.2"
 dependencies = [
  "anyhow",
  "axum",
