@@ -16,13 +16,13 @@ futures-util = "0.3.34"
 hex = "0.4.3"
 hmac = "0.13.0"
 prometheus = "0.14.0"
-redis = { version = "1.8.4", features = ["aio", "tokio-comp", "connection-manager", "tokio-rustls-comp", "num-bigint"] }
+redis = { version = "1.8.5", features = ["aio", "tokio-comp", "connection-manager", "tokio-rustls-comp", "num-bigint"] }
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 sha1_smol = "1.0.1"
 sha2 = "0.11.3"
 subtle = "2.6.1"
-tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "signal", "net", "sync", "time"] }
+tokio = { version = "1.54.2", features = ["macros", "rt-multi-thread", "signal", "net", "sync", "time"] }
 tower = { version = "0.5.3", features = ["limit"] }
 tower-http = { version = "0.7.1", features = ["trace"] }
 tracing = "0.1.44"
