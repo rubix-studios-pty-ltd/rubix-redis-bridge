@@ -25,8 +25,8 @@ subtle = "2.6.1"
 tokio = { version = "1.54.2", features = ["macros", "rt-multi-thread", "signal", "net", "sync", "time"] }
 tower = { version = "0.5.3", features = ["limit"] }
 tower-http = { version = "0.7.1", features = ["trace"] }
-tracing = "0.1.44"
-tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter", "fmt"] }
 
 [dev-dependencies]
 num-bigint = "0.5.1"
