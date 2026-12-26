@@ -60,12 +60,12 @@
     "pnpm": ">=10"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@upstash/ratelimit": "^2.2.4",
     "@upstash/realtime": "^1.2.3",
     "@upstash/redis": "^1.41.1",
     "ioredis": "^6.2.0",
     "undici": "^8.14.1"
   },
-  "packageManager": "pnpm@12.30.1"
+  "packageManager": "pnpm@12.31.0"
 }
